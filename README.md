@@ -1,5 +1,7 @@
 # Hospital Appointment Simulation | Python OOP
 
+**[Open live Streamlit demo](https://abhi-hospital-demo.streamlit.app/)** · Try the fictional appointment simulation.
+
 A small, standard-library Python exercise modelling doctors, patients, appointments and simulated consultation fees. It demonstrates object-oriented design and state management in a local command-line example.
 
 **Skills:** Python · Abstract base classes · Inheritance · Polymorphism · Encapsulation · Unit testing
@@ -15,7 +17,7 @@ python -m pip install -r requirements.txt
 streamlit run streamlit_app.py
 ```
 
-For a free Streamlit Community Cloud deployment, select this repository, branch `main`, entry point `streamlit_app.py`, and Python 3.12. No secrets or paid services are required. Online availability is not established by this local setup.
+For a free Streamlit Community Cloud deployment, select this repository, branch `main`, entry point `streamlit_app.py`, and Python 3.12. No secrets or paid services are required.
 
 Test the interactive demo locally (including its filter or booking workflow):
 
