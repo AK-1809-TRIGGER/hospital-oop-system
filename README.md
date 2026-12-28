@@ -4,6 +4,25 @@ A small, standard-library Python exercise modelling doctors, patients, appointme
 
 **Skills:** Python · Abstract base classes · Inheritance · Polymorphism · Encapsulation · Unit testing
 
+## Interactive Streamlit learning demo
+
+A session-only Streamlit interface demonstrates the existing OOP booking/cancellation and fee formulas with fixed fictional identities. It asks for no personal or health information and has no real bookings, payments or persistence.
+
+Local setup (Python 3.12, as tested):
+
+```bash
+python -m pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+For a free Streamlit Community Cloud deployment, select this repository, branch `main`, entry point `streamlit_app.py`, and Python 3.12. No secrets or paid services are required. Online availability is not established by this local setup.
+
+Test the interactive demo locally (including its filter or booking workflow):
+
+```bash
+python -m unittest discover -s tests -v
+```
+
 ## Model
 
 | Class | Role |
